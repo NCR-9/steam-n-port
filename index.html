@@ -3,203 +3,145 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="A student STEAM portfolio showcasing learning, projects, and reflection." />
+    <meta name="description" content="A student STEAM portfolio showcasing projects and learning." />
     <title>Steam N Port | Student STEAM Portfolio</title>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><circle cx=%2232%22 cy=%2232%22 r=%2232%22 fill=%22%2391bcd1%22/><text x=%2232%22 y=%2242%22 text-anchor=%22middle%22 font-family=%22Arial%22 font-size=%2232%22 fill=%22%23171916%22>S</text></svg>" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <header class="nav-wrap">
+    <header class="site-header">
       <nav class="nav container" aria-label="Main navigation">
-        <a class="brand" href="#top" aria-label="Portfolio home">
-          <span class="brand-mark">S</span>
-          <span>My Portfolio</span>
-        </a>
-        <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links">
-          <span></span><span></span>
-          <span class="sr-only">Open menu</span>
-        </button>
-        <div class="nav-links" id="nav-links">
+        <a class="brand" href="#top">Steam N Port</a>
+        <div class="nav-links">
           <a href="#about">About</a>
-          <a href="#work">Work</a>
-          <a class="nav-cta" href="#contact">Contact</a>
-          <button class="edit-button" id="edit-button" type="button">Edit</button>
+          <a href="#projects">Projects</a>
+          <button class="edit-button" id="edit-button" type="button">Edit my page</button>
         </div>
       </nav>
     </header>
 
     <main id="top">
       <section class="hero container">
-        <div class="hero-copy">
-          <p class="eyebrow" data-editable="hero-eyebrow"><span></span> Student STEAM Portfolio</p>
-          <h1 data-editable="hero-title">Curious mind.<br /><em>Creative maker.</em></h1>
-          <p class="hero-lede" data-editable="hero-lede">I explore ideas through science, technology, engineering, art, and mathematics — and turn what I learn into meaningful projects.</p>
-          <div class="hero-actions">
-            <a class="button button-dark" href="#work">Explore my work <span aria-hidden="true">↗</span></a>
-            <a class="text-link" href="#about">About me <span aria-hidden="true">↓</span></a>
-          </div>
-        </div>
+        <p class="eyebrow" data-edit-key="intro">Student STEAM portfolio</p>
+        <h1 data-edit-key="headline">I learn by making things.</h1>
+        <p class="hero-copy" data-edit-key="tagline">A little about what I’m curious about, and what I’ve made so far.</p>
+        <a class="primary-link" href="#projects">See my projects <span aria-hidden="true">↓</span></a>
       </section>
 
       <section class="about section container" id="about">
-        <div class="section-heading">
-          <p class="eyebrow"><span></span> About me</p>
-          <h2>Learning by making<br />and making by learning.</h2>
-        </div>
-        <div class="about-content">
-          <p class="about-lede" data-editable="about-lede">I am a student who asks questions, tests ideas, and enjoys finding creative solutions to real problems.</p>
-          <p data-editable="about-text">My STEAM portfolio documents not only what I create, but how I think. Each project shows the process: noticing a challenge, building a prototype, learning from mistakes, and improving the result.</p>
-        </div>
+        <p class="eyebrow">About me</p>
+        <h2 data-edit-key="about">I like asking questions, trying ideas, and learning as I go.</h2>
       </section>
 
-      <section class="work-section" id="work">
+      <section class="projects section" id="projects">
         <div class="container">
-          <div class="work-heading">
-            <div class="section-heading">
-              <p class="eyebrow"><span></span> Selected work</p>
-              <h2>Projects with purpose.</h2>
-            </div>
-          </div>
-
-          <div class="project-grid">
-            <article class="project-card project-large" data-category="technology">
-              <div class="project-info">
-                <p data-editable="project-1-meta">Technology · 2026</p>
-                <h3 data-editable="project-1-title">Climate Data Explorer</h3>
-                <span class="project-arrow" aria-hidden="true">↗</span>
-              </div>
+          <p class="eyebrow">Things I’ve made</p>
+          <h2>My projects</h2>
+          <div class="project-list" id="project-list">
+            <article class="project-card" data-project-id="climate">
+              <p class="project-category">Technology · 2026</p>
+              <h3>Climate Data Explorer</h3>
+              <p class="project-description">A small project for exploring weather and climate patterns.</p>
+              <div class="project-media"></div>
             </article>
-
-            <article class="project-card" data-category="engineering">
-              <div class="project-info">
-                <p data-editable="project-2-meta">Engineering · 2026</p>
-                <h3 data-editable="project-2-title">Cardboard Bridge</h3>
-                <span class="project-arrow" aria-hidden="true">↗</span>
-              </div>
+            <article class="project-card" data-project-id="bridge">
+              <p class="project-category">Engineering · 2026</p>
+              <h3>Cardboard Bridge</h3>
+              <p class="project-description">A bridge prototype designed, built, tested, and improved.</p>
+              <div class="project-media"></div>
             </article>
-
-            <article class="project-card" data-category="science">
-              <div class="project-info">
-                <p data-editable="project-3-meta">Science · 2025</p>
-                <h3 data-editable="project-3-title">Urban Garden Study</h3>
-                <span class="project-arrow" aria-hidden="true">↗</span>
-              </div>
-            </article>
-
-            <article class="project-card" data-category="technology">
-              <div class="project-visual visual-code">
-                <div class="code-window">
-                  <div class="code-dots"><i></i><i></i><i></i></div>
-                  <p><b>const</b> idea = <em>"possible"</em>;</p>
-                  <p><b>make</b>(idea);</p>
-                </div>
-                <span>04</span>
-              </div>
-              <div class="project-info">
-                <p>Technology · 2025</p>
-                <h3>Interactive Story</h3>
-                <span class="project-arrow" aria-hidden="true">↗</span>
-              </div>
+            <article class="project-card" data-project-id="garden">
+              <p class="project-category">Science · 2025</p>
+              <h3>Urban Garden Study</h3>
+              <p class="project-description">An observation project about growing plants in a small space.</p>
+              <div class="project-media"></div>
             </article>
           </div>
         </div>
       </section>
 
-      <section class="contact container" id="contact">
-        <div>
-          <p class="eyebrow"><span></span> Let’s connect</p>
-          <h2>Have a project<br />idea to share?</h2>
-        </div>
-        <a class="button button-light" href="mailto:student@example.com">Send a message <span aria-hidden="true">↗</span></a>
+      <section class="closing container">
+        <h2 data-edit-key="closing">Thanks for stopping by!</h2>
       </section>
     </main>
 
-    <footer>
+    <footer class="site-footer">
       <div class="container footer-inner">
-        <a class="brand" href="#top"><span class="brand-mark">S</span><span>My Portfolio</span></a>
-        <p>© <span id="year"></span> Student STEAM Portfolio</p>
-        <a href="#top">Back to top ↑</a>
+        <span>Steam N Port</span>
+        <span>Student STEAM Portfolio · <span id="year"></span></span>
       </div>
     </footer>
 
-    <div class="edit-toolbar" id="edit-toolbar" aria-label="Editing controls">
-      <button class="edit-save" id="edit-save" type="button">Save changes</button>
-      <button class="edit-cancel" id="edit-cancel" type="button">Cancel</button>
-      <button class="edit-panel-toggle" id="edit-panel-toggle" type="button">Editor</button>
-    </div>
+    <dialog class="password-dialog" id="password-dialog">
+      <form id="password-form">
+        <h2>Open page editor</h2>
+        <p>Enter your password to make changes.</p>
+        <label class="sr-only" for="edit-password">Password</label>
+        <input id="edit-password" type="password" autocomplete="current-password" placeholder="Password" required />
+        <p class="error-message" id="password-error" role="alert"></p>
+        <div class="dialog-actions">
+          <button class="button-quiet" id="password-cancel" type="button">Cancel</button>
+          <button class="button-primary" type="submit">Continue</button>
+        </div>
+      </form>
+    </dialog>
 
-    <aside class="visual-editor" id="visual-editor" aria-label="Visual editor" hidden>
-      <div class="visual-editor-header">
-        <strong>Page editor</strong>
-        <button id="visual-editor-close" type="button" aria-label="Close editor">×</button>
+    <aside class="editor" id="editor" aria-label="Page editor" hidden>
+      <div class="editor-heading">
+        <div>
+          <p class="eyebrow">Your tools</p>
+          <h2>Edit your page</h2>
+        </div>
+        <button id="editor-close" class="icon-button" type="button" aria-label="Close editor">×</button>
       </div>
-      <label>
-        Selection
-        <select id="selection-type">
-          <option value="section">Section</option>
-          <option value="project">Project</option>
-        </select>
-      </label>
-      <label>
-        Width
-        <input id="width-control" type="range" min="60" max="100" value="100" />
-      </label>
-      <label>
-        Text size
-        <input id="scale-control" type="range" min="80" max="140" value="100" />
-      </label>
-      <label>
-        Background
-        <input id="background-control" type="color" value="#171916" />
-      </label>
-      <label>
-        Text color
-        <input id="text-control" type="color" value="#f1f2ec" />
-      </label>
-      <label>
-        Accent
-        <input id="accent-control" type="color" value="#91bcd1" />
-      </label>
-      <label>
-        Add media
-        <select id="media-type">
-          <option value="image">Image</option>
-          <option value="video">Video</option>
-          <option value="code">Code</option>
-          <option value="embed">Link / embed</option>
-        </select>
-      </label>
-      <label>
-        URL or file
-        <input id="media-url" type="url" placeholder="https://…" />
-      </label>
-      <label>
-        Image or video file
-        <input id="media-file" type="file" accept="image/*,video/*" />
-      </label>
-      <label>
-        Code or embed content
-        <textarea id="media-content" rows="4" placeholder="<p>HTML or code</p>"></textarea>
-      </label>
-      <button id="add-media" class="editor-add-media" type="button">Add block</button>
-      <div class="visual-editor-actions">
-        <button id="add-project" type="button">+ Add project</button>
-        <button id="remove-project" type="button">Remove selected</button>
-        <button id="reset-design" type="button">Reset design</button>
+      <p class="editor-help">Tap a project first if you want to move, resize, add to, or remove it.</p>
+
+      <div class="editor-actions">
+        <button class="action-button" id="edit-text" type="button">✏️ <span>Edit words</span></button>
+        <button class="action-button" id="add-project" type="button">＋ <span>Add a project</span></button>
+        <button class="action-button" id="add-media-button" type="button">🖼️ <span>Add a photo or video</span></button>
+        <input id="media-file" type="file" accept="image/*,video/*" hidden />
+        <button class="action-button" id="toggle-code" type="button">&lt;/&gt; <span>Add a code sample</span></button>
+        <div class="code-entry" id="code-entry" hidden>
+          <label for="code-content">Paste or type your code</label>
+          <textarea id="code-content" rows="5" placeholder="Your code goes here"></textarea>
+          <button class="button-primary full-button" id="save-code" type="button">Add code sample</button>
+        </div>
       </div>
-      <p class="editor-tip">Tip: click a section or project to select it. Drag project cards to reorder them.</p>
+
+      <div class="selected-tools">
+        <p class="eyebrow">Selected project</p>
+        <p id="selection-help">Tap a project on the page to select it.</p>
+        <div class="button-row">
+          <button id="move-up" type="button" disabled>↑ Move up</button>
+          <button id="move-down" type="button" disabled>↓ Move down</button>
+        </div>
+        <div class="button-row">
+          <button id="make-smaller" type="button" disabled>A− Smaller</button>
+          <button id="make-bigger" type="button" disabled>A+ Bigger</button>
+        </div>
+        <button class="remove-button" id="remove-project" type="button" disabled>Remove this project</button>
+      </div>
+
+      <p class="local-note">Changes save on this device only. They won’t appear for other visitors.</p>
+      <div class="editor-footer">
+        <button class="button-quiet" id="discard-changes" type="button">Undo changes</button>
+        <button class="button-primary" id="save-changes" type="button">Save changes</button>
+      </div>
     </aside>
 
-    <dialog class="edit-modal" id="edit-modal">
-      <form id="edit-form">
-        <h2>Edit portfolio</h2>
-        <input id="edit-password" type="password" autocomplete="current-password" placeholder="Password" required />
-        <div class="edit-modal-actions">
-          <button id="edit-close" type="button">Cancel</button>
-          <button type="submit">Unlock</button>
+    <dialog class="password-dialog" id="project-dialog">
+      <form id="project-form">
+        <h2>Add a project</h2>
+        <label for="project-title-input">Project name</label>
+        <input id="project-title-input" maxlength="80" required />
+        <label for="project-category-input">What kind of project?</label>
+        <input id="project-category-input" maxlength="50" placeholder="Science, art, coding…" />
+        <label for="project-description-input">What did you make?</label>
+        <textarea id="project-description-input" rows="3" maxlength="240" placeholder="A short description"></textarea>
+        <div class="dialog-actions">
+          <button class="button-quiet" id="project-cancel" type="button">Cancel</button>
+          <button class="button-primary" type="submit">Add project</button>
         </div>
       </form>
     </dialog>
